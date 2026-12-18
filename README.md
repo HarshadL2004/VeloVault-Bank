@@ -133,6 +133,3 @@ Build the frontend for production:
 npm run build
 ```
 
-## Contributing
-
-Contributions are welcome. Fork the repository, create a focused feature branch, make and test your changes, then open a pull request.
